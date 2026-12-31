@@ -1098,17 +1098,18 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* 8. Contact Section (Clean Google Map Background) */}
-        <section id="contact" className="scroll-mt-24 py-16 lg:py-24 px-4 sm:px-6 bg-white">
-          <div className="relative max-w-6xl mx-auto rounded-3xl overflow-hidden p-6 sm:p-10 lg:p-12 shadow-2xl border border-slate-200 grid lg:grid-cols-12 gap-8 lg:gap-10 items-center bg-slate-100">
-            {/* Live Google Map Background (shifted so marker aligns behind left contact block) */}
-            <iframe
-              title="XO Develop Location Map"
-              src={`https://maps.google.com/maps?q=12.25555,102.564336&hl=${lang}&z=15&output=embed`}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="absolute inset-y-0 -left-[30%] w-[130%] h-full border-0 pointer-events-none"
-            />
+        {/* 8. Contact Section (Full-Bleed Google Map Background) */}
+        <section id="contact" className="relative scroll-mt-24 py-16 lg:py-24 px-4 sm:px-6 overflow-hidden bg-slate-100">
+          {/* Live Full-Bleed Google Map Background */}
+          <iframe
+            title="XO Develop Location Map"
+            src={`https://maps.google.com/maps?q=12.25555,102.564336&hl=${lang}&z=15&output=embed`}
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="absolute inset-y-0 -left-[20%] w-[120%] h-full border-0 pointer-events-none"
+          />
+
+          <div className="relative z-10 max-w-6xl mx-auto grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
 
             <div className="relative z-10 lg:col-span-5 space-y-6 rounded-3xl bg-white/80 backdrop-blur-sm text-slate-900 p-6 sm:p-8 shadow-xl border border-white/80">
               <div>
