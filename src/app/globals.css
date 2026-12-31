@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    /* 1rem is at least 16px across all devices so text-sm (0.875rem) is never below 14px */
+    font-size: clamp(16px, 0.25vw + 15px, 17px);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: "Noto Sans Thai", "Inter", system-ui, -apple-system, sans-serif;
+    font-size: 1rem;
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+}
