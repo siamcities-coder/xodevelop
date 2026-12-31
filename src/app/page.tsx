@@ -752,11 +752,11 @@ export default function HomePage() {
 
                     <div className="relative h-full p-6 flex flex-col justify-between text-white">
                       <div className="flex items-center justify-between gap-2">
-                        <span className="px-3 py-1 rounded-full bg-white text-slate-900 text-sm font-bold">
+                        <span className="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md border border-white/30 text-white text-sm font-semibold whitespace-nowrap">
                           {t(project.tag)}
                         </span>
                         {!isActive && (
-                          <span className="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center">
+                          <span className="w-8 h-8 rounded-full bg-white/20 backdrop-blur-md border border-white/25 flex items-center justify-center shrink-0">
                             <Plus className="w-4 h-4" />
                           </span>
                         )}

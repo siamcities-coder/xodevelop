@@ -643,12 +643,12 @@ export const siteContent = {
       {
         id: "proj-resort-template",
         category: "digital",
-        tag: { th: "Koh Chang Web Template", en: "Koh Chang Web Template" },
+        tag: { th: "เว็บไซต์รีสอร์ท", en: "Resort Web" },
         metric: "0.9s",
         metricSub: { th: "โหลดไวบนมือถือ 2 ภาษา", en: "Fast Bilingual Mobile Load" },
         title: {
-          th: "ต้นแบบเว็บไซต์รีสอร์ท & ธุรกิจท่องเที่ยว (เกาะช้าง)",
-          en: "Koh Chang Resort & Hospitality Web Template",
+          th: "เว็บไซต์ประชาสัมพันธ์และรับจองสำหรับรีสอร์ทและธุรกิจ",
+          en: "Modern Resort & Business Website",
         },
         description: {
           th: "โครงสร้างเว็บไซต์ 2 ภาษา โหลดเร็วบนมือถือ พร้อมระบบฟอร์มสอบถามห้องพักที่ปลอดภัยและประหยัดค่า Hosting",
@@ -671,7 +671,7 @@ export const siteContent = {
       {
         id: "proj-duriland",
         category: "digital",
-        tag: { th: "Live Web App", en: "Live Web App" },
+        tag: { th: "Duriland App", en: "Duriland App" },
         metric: "Live",
         metricSub: { th: "ออนไลน์ใช้งานจริง (duriland.com)", en: "Online in Production" },
         title: {
@@ -724,7 +724,7 @@ export const siteContent = {
       {
         id: "proj-electrical-renovation",
         category: "energy",
-        tag: { th: "Electrical Safety", en: "Electrical Safety" },
+        tag: { th: "Electrical Lv.1", en: "Electrical Lv.1" },
         metric: "Lv.1",
         metricSub: { th: "มาตรฐานช่างไฟฟ้าภายในอาคาร", en: "Certified Safety Standard" },
         title: {
