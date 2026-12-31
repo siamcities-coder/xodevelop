@@ -57,7 +57,7 @@ export const siteContent = {
     showcase: { th: "ผลงาน", en: "Showcase" },
     faq: { th: "คำถามที่พบบ่อย", en: "FAQ" },
     contact: { th: "ติดต่อเรา", en: "Contact" },
-    cta: { th: "ปรึกษาฟรี", en: "Book a Call" },
+    cta: { th: "ปรึกษาฟรี โทร. 0926971441", en: "Free Consult · 0926971441" },
   },
   hero: {
     badge: {
@@ -960,8 +960,8 @@ export const siteContent = {
         en: "Briefly describe your website, solar, or electrical needs...",
       },
       submit: {
-        th: "ส่งข้อความปรึกษาเรา",
-        en: "Send Inquiry",
+        th: "ปรึกษาฟรี โทร. 0926971441",
+        en: "Free Consultation · Call 0926971441",
       },
       successTitle: {
         th: "ส่งข้อความเรียบร้อยแล้ว",

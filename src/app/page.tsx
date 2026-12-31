@@ -199,9 +199,10 @@ export default function HomePage() {
             </div>
 
             <a
-              href="#contact"
+              href="tel:0926971441"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-red-600 hover:bg-red-700 text-white text-sm font-semibold transition-all shadow-sm hover:shadow"
             >
+              <Phone className="w-4 h-4" />
               {t(siteContent.nav.cta)}
             </a>
           </div>
@@ -1042,7 +1043,7 @@ export default function HomePage() {
                   {t(siteContent.faqSection.cardDesc)}
                 </p>
                 <a
-                  href="#contact"
+                  href="tel:0926971441"
                   className="block w-full py-2.5 text-center rounded-full border-2 border-red-600 text-red-600 hover:bg-red-600 hover:text-white font-semibold text-sm transition-colors"
                 >
                   {t(siteContent.nav.cta)}
@@ -1191,7 +1192,7 @@ export default function HomePage() {
                     </button>
                   </div>
                 ) : (
-                  <form onSubmit={handleMockSubmit} className="space-y-4">
+                  <form onSubmit={(e) => e.preventDefault()} className="space-y-4">
                     <div className="grid sm:grid-cols-2 gap-4">
                       <div>
                         <label className="block text-sm font-semibold text-slate-700 mb-1.5">
@@ -1252,12 +1253,13 @@ export default function HomePage() {
                       />
                     </div>
 
-                    <button
-                      type="submit"
-                      className="w-full py-3.5 rounded-full bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition-colors shadow-md shadow-red-600/20"
+                    <a
+                      href="tel:0926971441"
+                      className="w-full py-3.5 rounded-full bg-red-600 hover:bg-red-700 text-white font-semibold text-sm transition-colors shadow-md shadow-red-600/20 inline-flex items-center justify-center gap-2"
                     >
+                      <Phone className="w-4 h-4" />
                       {t(siteContent.contactSection.form.submit)}
-                    </button>
+                    </a>
                   </form>
                 )}
               </div>
