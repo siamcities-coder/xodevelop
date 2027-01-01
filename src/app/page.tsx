@@ -852,17 +852,22 @@ export default function HomePage() {
           </div>
 
           <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            {/* Left Sticky Story Heading */}
-            <div className="lg:col-span-4 lg:sticky lg:top-28 space-y-5 rounded-3xl bg-white/90 backdrop-blur-md p-6 sm:p-7 border border-white/80 shadow-lg">
+            {/* Left Sticky Story Heading with Floating Nong Mon Mascot */}
+            <div className="lg:col-span-4 lg:sticky lg:top-28 space-y-5 rounded-3xl bg-white/95 backdrop-blur-md p-6 sm:p-7 border border-white/80 shadow-lg">
               <div className="inline-flex items-center gap-2 text-sm font-bold tracking-widest uppercase text-slate-500">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500" />
                 {t(siteContent.durilandSection.eyebrow)}
               </div>
-              <h2 className="text-2xl sm:text-3xl font-bold tracking-tight leading-tight">
-                <span className="text-slate-950">{t(siteContent.durilandSection.titleDark)} </span>
-                <span className="text-slate-500">{t(siteContent.durilandSection.titleMuted)}</span>
-              </h2>
-              <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+
+              <div className="flex justify-center py-2">
+                <img
+                  src="/images/nong-mon-mascot.jpg"
+                  alt="น้องหมอน Duriland Mascot"
+                  className="w-36 h-36 sm:w-44 sm:h-44 object-contain animate-float mix-blend-multiply"
+                />
+              </div>
+
+              <p className="font-bold text-slate-900 text-base sm:text-lg leading-relaxed">
                 {t(siteContent.durilandSection.description)}
               </p>
 
