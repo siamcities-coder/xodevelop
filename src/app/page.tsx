@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import {
   Globe,
   ShieldCheck,
@@ -49,8 +49,28 @@ function ServiceIcon({
   }
 }
 
+const HERO_BACKGROUNDS = [
+  {
+    src: "/images/hero-kohchang-bg.jpg",
+    alt: "Koh Chang & Trat Solar Energy, Ferry, Resorts, Orchards, and Fishing",
+  },
+  {
+    src: "/images/hero-foodtruck-solar.jpg",
+    alt: "Suzuki Carry Food Truck and Street Food Stall with Rooftop Solar Panels",
+  },
+  {
+    src: "/images/hero-restaurant-pos.jpg",
+    alt: "Modern Restaurant with POS System, Queue Display, and Mobile Ordering",
+  },
+];
+
 export default function HomePage() {
   const [lang, setLang] = useState<Lang>("th");
+  const [heroBgIndex, setHeroBgIndex] = useState(0);
+
+  useEffect(() => {
+    setHeroBgIndex(Math.floor(Math.random() * HERO_BACKGROUNDS.length));
+  }, []);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [selectedService, setSelectedService] = useState<ServiceItem | null>(null);
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
@@ -252,9 +272,20 @@ export default function HomePage() {
       </header>
 
       <main className="flex-1">
-        {/* 1. Hero Section with Dual-Tone Typography & Layered Stage */}
-        <section id="home" className="pt-10 pb-14 lg:pt-16 lg:pb-20">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        {/* 1. Hero Section with Full-Row Koh Chang Background, Dual-Tone Typography & Layered Stage */}
+        <section id="home" className="relative overflow-hidden pt-10 pb-14 lg:pt-16 lg:pb-20 bg-white">
+          {/* Full-Row Background Image (Randomized across 3 scenes on load) */}
+          <div className="absolute inset-0 pointer-events-none">
+            <img
+              src={HERO_BACKGROUNDS[heroBgIndex].src}
+              alt={HERO_BACKGROUNDS[heroBgIndex].alt}
+              className="w-full h-full object-cover object-center transition-opacity duration-500"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-white/80 via-white/25 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-b from-white/25 via-transparent via-15% to-white" />
+          </div>
+
+          <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6">
             <div className="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
               {/* Left Column */}
               <div className="lg:col-span-6 space-y-6">
@@ -263,13 +294,13 @@ export default function HomePage() {
                   <span>{t(siteContent.hero.badge)}</span>
                 </div>
 
-                {/* Dual-Tone Display Headline */}
+                {/* Dual-Tone Display Headline (high contrast over scenic background) */}
                 <h1 className="text-3xl sm:text-4xl lg:text-[2.85rem] font-bold tracking-tight leading-[1.18]">
                   <span className="text-slate-950">{t(siteContent.hero.titleDark)} </span>
-                  <span className="text-slate-400">{t(siteContent.hero.titleMuted)}</span>
+                  <span className="text-red-600">{t(siteContent.hero.titleMuted)}</span>
                 </h1>
 
-                <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
+                <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed">
                   {t(siteContent.hero.description)}
                 </p>
 
@@ -315,9 +346,6 @@ export default function HomePage() {
                           {t(siteContent.hero.liveCard.subtitle)}
                         </div>
                       </div>
-                      <span className="px-2.5 py-0.5 rounded-full bg-red-50 text-red-600 text-sm font-bold">
-                        {t(siteContent.hero.liveCard.status)}
-                      </span>
                     </div>
 
                     <ul className="mt-2.5 space-y-1.5">
